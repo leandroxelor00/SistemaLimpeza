@@ -28,7 +28,7 @@ class ProdutosDAO:
         product = [product for product in self.viewList() if product["idProd"] == id]
         if product:
             for product in product:
-                return f"ID: {product["idProd"]} | Produto: {product["nome"]} | Preço: {product["valor"]} | Fornecedor: {product["idFornecedor"]}"
+                return f"ID: {product["idProd"]} | Produto: {product["nome"]} | Preço: {product["valor"]}"
         else:
             raise ValueError("Produto não encontrado por esse ID")
     
@@ -39,7 +39,6 @@ if __name__ == '__main__':
             "idProd": 1,
             "nome": "dada",
             "valor":75,
-            "idFornecedor": 3
         }
     p.addProd(prod)
 

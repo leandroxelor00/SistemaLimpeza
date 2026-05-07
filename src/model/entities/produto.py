@@ -2,11 +2,10 @@
 
 class Produto:
 
-    def __init__(self,idProd:int,nome:str,marca:str,idFornecedor:int,valor:float=None):
+    def __init__(self,idProd:int,nome:str,marca:str,valor:float=None):
         self.__idProd = idProd
         self.__nome = nome
         self.__marca = marca
-        self.__idFornecedor = idFornecedor
         self.__valor = valor
 
     @property
@@ -37,10 +36,6 @@ class Produto:
     def idProd(self):
         return self.__idProd
 
-    @property
-    def idFornecedor(self):
-        return self.__idFornecedor
-
     def __eq__(self, other):
         return (self.__idProd,self.__nome) == (other.idProd,other.nome)
 
@@ -53,7 +48,6 @@ class Produto:
             "idProd": self.__idProd,
             "nome": self.__nome,
             "marca": self.__marca,
-            "idFornecedor": self.__idFornecedor,
             "valor": self.__valor
         }
 
@@ -63,6 +57,5 @@ class Produto:
             data["idProd"],
             data["nome"],
             data["marca"],
-            data["idFornecedor"],
             data["valor"]
         )
