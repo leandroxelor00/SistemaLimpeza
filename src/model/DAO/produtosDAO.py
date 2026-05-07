@@ -9,9 +9,9 @@ class ProdutosDAO:
     def addProd(self,data:dict):
         try:
             self.__conn.save(data)
-            print("product adicionado")
+            return "product adicionado"
         except Exception as e:
-            raise print("Erro ao adicionar product: ",e)
+            raise print("Erro ao adicionar product")
 
     def viewList(self):
         return self.__conn.listData()
@@ -33,19 +33,19 @@ class ProdutosDAO:
             raise ValueError("Produto não encontrado por esse ID")
     
 
-if __name__ == '__main__':
-    p = ProdutosDAO()
-    prod = {
-            "idProd": 1,
-            "nome": "dada",
-            "valor":75,
-        }
-    p.addProd(prod)
-
-    # print(p.searchById(1))
-
-    # try:
-    #     for i in p.viewList():
-    #         print(f"ID: {i["idProd"]} | Produto: {i["nome"]} | R$$: {i["valor"]}")
-    # except:
-    #     print("erro ao consultar os produtos")
+# if __name__ == '__main__':
+#     p = ProdutosDAO()
+#     prod = {
+#             "idProd": 1,
+#             "nome": "dada",
+#             "valor":75,
+#         }
+#     p.addProd(prod)
+#
+#     # print(p.searchById(1))
+#
+#     # try:
+#     #     for i in p.viewList():
+#     #         print(f"ID: {i["idProd"]} | Produto: {i["nome"]} | R$$: {i["valor"]}")
+#     # except:
+#     #     print("erro ao consultar os produtos")

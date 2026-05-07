@@ -1,4 +1,3 @@
-
 from flet import *
 
 
@@ -10,9 +9,17 @@ class ViewProduto(View):
         self.marcaProd=TextField(label="Marca",icon=Icons.ADD_BOX,col=7)
         self.valorProd=TextField(label="Valor",prefix="R$",col=3)
         self.btnCadastrarProduto=Button("Add Prod",icon=CupertinoIcons.PLUS,col=3)
-        self.nomeFornecedor=TextField(label="Nome do Fornecedor",icon=CupertinoIcons.CUBE_BOX_FILL,col=7)
-        self.btnCadastrarFornecedor = Button("Add Fornec.", icon=CupertinoIcons.PLUS, col=3)
         self.route = "/"
+
+        self.tabelaProduto = DataTable(
+            columns=[
+                DataColumn(label=Text("IdProd")),
+                DataColumn(label=Text("Nome")),
+                DataColumn(label=Text("Marca")),
+                DataColumn(label=Text("Valor R$")),
+            ],
+            col=12
+        )
 
     def build(self):
         modalProduto=Container(
@@ -22,19 +29,21 @@ class ViewProduto(View):
                     ResponsiveRow(controls=[self.marcaProd, self.btnCadastrarProduto], alignment=MainAxisAlignment.SPACE_AROUND)
                 ]
             ),border=Border.all(2,"Black"),height=150,padding=15,
-            col={"sm":12,"md":6}
+            col=12
         )
 
-        modalFornecedor=Container(
-            content=Column(
-                controls=[
-                    ResponsiveRow(controls=[self.nomeFornecedor,self.btnCadastrarFornecedor],alignment=MainAxisAlignment.SPACE_AROUND)
-                ]
-            ),border=Border.all(2,"Black"),height=150,padding=15,
-            col={"sm":12,"md":6}
+        modalTabela=Container(
+            content=ResponsiveRow(controls=[self.tabelaProduto],alignment=MainAxisAlignment.SPACE_BETWEEN),
+            padding=Padding(10,20,10,20),
+            border=Border.all(2, "Black"),
         )
 
-        self.controls=[ResponsiveRow(controls=[modalProduto,modalFornecedor],alignment=MainAxisAlignment.SPACE_BETWEEN)]
+        self.controls=[Column(
+            controls=[modalProduto,modalTabela]
+
+                    )
+            ]
+
         return self.controls
 
 

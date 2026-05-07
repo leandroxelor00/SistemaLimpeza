@@ -4,9 +4,8 @@ from json import JSONDecodeError
 
 class GeradorID:
 
-    def __init__(self,fileDB,atributo):
-        self.path = r"C:\Users\leandro.ccmata\PycharmProjects\SistemaLimpeza\src\infraestrutura\database"
-        self.fileDB = fileDB
+    def __init__(self,path,atributo):
+        self.path = fr"C:\Users\leandro.ccmata\PycharmProjects\SistemaLimpeza\src\infraestrutura\database\{path}"
         self.idGerado = None
         try:
             with open(self.path,"r",encoding="utf-8") as file:
@@ -18,5 +17,5 @@ class GeradorID:
             self.idGerado = 1
 
 if __name__ == '__main__':
-    ge = GeradorID(path,"produtos.json",1)
+    ge = GeradorID("produtos.json",1)
     print(ge.idGerado)

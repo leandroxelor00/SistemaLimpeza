@@ -7,11 +7,10 @@
     <list default="true" id="637c62ac-951c-49e3-a016-162a1182a1bb" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/controlers/produtoController.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/controlers/produtoController.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/constructors/produtosConstructors.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/constructors/produtosConstructors.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/model/DAO/fornecedorDAO.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/infraestrutura/database/produtos.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/infraestrutura/database/produtos.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/infraestrutura/services/geradorId.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/infraestrutura/services/geradorId.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/model/DAO/produtosDAO.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/model/DAO/produtosDAO.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/model/entities/fornecedor.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/model/entities/produto.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/model/entities/produto.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/views/viewProduto.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/views/viewProduto.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />

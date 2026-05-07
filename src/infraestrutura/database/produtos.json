@@ -1,15 +1,38 @@
 [
     {
         "idProd": 1,
-        "nome": "dada",
-        "valor": 75,
-        "idFornecedor": 3
+        "nome": "Arroz",
+        "marca": "Carioca",
+        "valor": "12.5"
     },
     {
         "idProd": 2,
-        "nome": "Feijao",
-        "marca": "Janjao",
-        "idFornecedor": 1,
-        "valor": 10
+        "nome": "Feijão",
+        "marca": "Camil",
+        "valor": "10.3"
+    },
+    {
+        "idProd": 3,
+        "nome": "Cuscuz",
+        "marca": "Do Vale",
+        "valor": "7.6"
+    },
+    {
+        "idProd": 4,
+        "nome": "Ana Maria",
+        "marca": "Ana Maria",
+        "valor": "30"
+    },
+    {
+        "idProd": 5,
+        "nome": "Maçarico",
+        "marca": "Maçaroca",
+        "valor": "50"
+    },
+    {
+        "idProd": 6,
+        "nome": "dasd",
+        "marca": "asda",
+        "valor": "123"
     }
 ]
