@@ -1,0 +1,15 @@
+[
+    {
+        "idProd": 1,
+        "nome": "dada",
+        "valor": 75,
+        "idFornecedor": 3
+    },
+    {
+        "idProd": 2,
+        "nome": "Feijao",
+        "marca": "Janjao",
+        "idFornecedor": 1,
+        "valor": 10
+    }
+]

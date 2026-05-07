@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="637c62ac-951c-49e3-a016-162a1182a1bb" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/SistemaLimpeza.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/controlers/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/controlers/produtoController.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/infraestrutura/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/infraestrutura/database/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/infraestrutura/database/estoque.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/infraestrutura/database/fornecedor.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/infraestrutura/database/funcionarios.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/infraestrutura/database/produtos.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/infraestrutura/services/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/infraestrutura/services/geradorId.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/constructors/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/constructors/produtosConstructors.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/handleProcess.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/model/DAO/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/model/DAO/baseDB.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/model/DAO/estoqueDAO.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/model/DAO/fornecedorDAO.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/model/DAO/funcionarioDAO.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/model/DAO/produtosDAO.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/model/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/model/entities/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/model/entities/estoque.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/model/entities/fornecedor.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/model/entities/funcionario.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/model/entities/movimentacao.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/model/entities/produto.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/model/entities/sala.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/views/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/views/viewProduto.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7
+}</component>
+  <component name="ProjectId" id="3D4kc6GrFbg7IBjVTpEMxFk8NaF" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.app.executor": "Run",
+    "Python.baseDB.executor": "Run",
+    "Python.estoqueDAO.executor": "Run",
+    "Python.fornecedorDAO.executor": "Run",
+    "Python.funcionarioDAO.executor": "Run",
+    "Python.geradorId.executor": "Run",
+    "Python.handleProcess.executor": "Run",
+    "Python.produtoController.executor": "Run",
+    "Python.produtosDAO.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "master",
+    "settings.editor.selected.configurable": "settings.sync"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\leandro.ccmata\PycharmProjects\SistemaLimpeza\src\infraestrutura" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-1bde30d8e611-7b97d883f26b-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-252.25557.130" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="637c62ac-951c-49e3-a016-162a1182a1bb" name="Changes" comment="" />
+      <created>1777548806101</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1777548806101</updated>
+    </task>
+    <servers />
+  </component>
+</project>
